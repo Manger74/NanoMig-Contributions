@@ -26,7 +26,7 @@
   
 - RTG Graphics 1024x768, 800x600, 768 576 ✔️  
 - DblPAL & DblNTSC flickerfree screen resolutions 720 x 550 (454) ✔️
-- SuperPAL 800x600 @ 50 Hz interlaced
+- SuperPAL 800x600 @ 50 Hz interlaced ✔️
 
 ### Input Devices
 
