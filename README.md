@@ -10,21 +10,25 @@
 - Stereo Mix ✔️  
 - Kick Switch Lite ✔️
 - Drive Sounds for HDD & Floppy ✔️
+- Minimal Drive Sounds / HQ Drive Sounds ✔️
 - Config Selector ✔️ 
 - Core Selector   
-   
+
+### Networking
   
 - AT Modem Bridge ✔️
-- PPP Serial Connection (Roadshow <> Companion) ✔️
-- PLIP Network Connection ✔️
-- A314 Networking ✔️  
+- PPP Serial Connection (Serial Port) ✔️
+- PLIP Network Connection (Parallel Port) ✔️
+- A314 Networking (Clockport) ✔️
+- NanoPort Networking (Zorro II) ✔️
 
-        
-- Minimal Drive Sounds / HQ Drive Sounds ✔️  
+### Graphics
+  
 - RTG Graphics 1024x768, 800x600, 768 576 ✔️  
 - DblPAL & DblNTSC flickerfree screen resolutions 720 x 550 (454) ✔️
+- SuperPAL 800x600 @ 50 Hz interlaced
+
+### Input Devices
 
 - Competition Pro V3 recoginition ✔️
 - Competition Pro V3 button mapping
-
-
